@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parcial Multimedia</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="fondo-oscuro">
+
+    <div class="contenedor-bento">
+        
+        <header class="bento-item encabezado">
+            <h1>Parcial Producción Multimedial</h1>
+            <nav class="navegacion">
+                <a href="#sobre-mi">Inicio</a>
+                <a href="#galeria">Galería</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </header>
+
+        <section id="sobre-mi" class="bento-item perfil">
+            <div class="perfil-contenido">
+                <img src="https://images.unsplash.com/photo-1511367461989-f85a21fda167?q=80&w=300&auto=format&fit=crop" alt="Perfil" class="foto-perfil">
+                <div class="perfil-texto">
+                    <h2>Sobre Mí</h2>
+                    <p>Estudiante de ingenieria telematica enfocado en experiencias digitales interactivas y diseño futurista.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bento-item hobbies">
+            <h3>Mis Hobbies</h3>
+            <ul class="lista-hobbies">
+                <li>Desarrollo Web</li>
+                <li>Diseño 3D</li>
+                <li>Programacion</li>
+            </ul>
+        </section>
+
+        <section class="bento-item accion">
+            <p>¿Cansado del mismo entorno?</p>
+            <button id="cambiarFondo" class="boton-neon">Cambiar Ambiente</button>
+        </section>
+
+        <section id="galeria" class="bento-item galeria">
+            <h3>Galería de Proyectos</h3>
+            <div class="rejilla-galeria">
+                <figure class="tarjeta-imagen">
+                    <img src="https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?q=80&w=400&auto=format&fit=crop" alt="Proyecto 1" data-id="1">
+                    <figcaption>Ciberespacio</figcaption>
+                </figure>
+                <figure class="tarjeta-imagen">
+                    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=400&auto=format&fit=crop" alt="Proyecto 2" data-id="2">
+                    <figcaption>Hardware Retro</figcaption>
+                </figure>
+                <figure class="tarjeta-imagen">
+                    <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=400&auto=format&fit=crop" alt="Proyecto 3" data-id="3">
+                    <figcaption>Código Fuente</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="contacto" class="bento-item contacto">
+            <h3>Contacto</h3>
+            <form id="formularioContacto" class="formulario-neon">
+                <input type="text" id="nombre" placeholder="Nombre completo">
+                <input type="email" id="correo" placeholder="Correo electrónico">
+                <textarea id="mensaje" placeholder="Tu mensaje (mínimo 20 caracteres)"></textarea>
+                <button type="submit" class="boton-neon">Enviar</button>
+            </form>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
